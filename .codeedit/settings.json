@@ -1,0 +1,12 @@
+{
+  "tasks" : [
+    {
+      "name" : "run",
+      "command" : "file=$(ls -t **\/*.py 2>\/dev\/null | head -1)\necho \"Running: $file\" && python3 \"$file\"",
+      "workingDirectory" : "~\/Documents\/LC\/strivers-sde-sheet"
+    }
+  ],
+  "project" : {
+    "projectName" : "run python"
+  }
+}

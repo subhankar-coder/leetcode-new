@@ -1,0 +1,10 @@
+# Lapce run configuration
+# Place this file at: <your-project>/.lapce/run.toml
+
+# ── Run current Python file ────────────────────────────────────────────────
+[[configs]]
+name = "Run last-modified .py"
+program = "bash"
+args = ["-c", "python3 \"$(ls -t *.py | head -1)\""]
+cwd = "${workspace}"
+ 
